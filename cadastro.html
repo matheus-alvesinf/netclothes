@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro - NETCLOTHES</title>
+    <link rel="stylesheet" href="cadastro.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rethink+Sans:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo"><a href="index.html">NETCLOTHES</a></div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="quemsomos.html">quem somos</a></li>
+                    <li><a href="produto.html">roupas</a></li>
+                    <li><a href="contato.html">contato</a></li>
+                    <li><a href="cadastro.html">cadastro</a></li>
+                </ul>
+            </nav>
+            <div class="search-and-icons">
+                <input type="text" placeholder="Pesquisar...">
+                <a href="#"><img src="heart.png" alt="Coração" class="icon"></a>
+                <a href="carrinho.html"><img src="shopping-cart.png" alt="Carrinho" class="icon"></a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="register-page">
+            <h1>Crie Sua Conta</h1>
+            <p>Cadastre-se para aproveitar promoções exclusivas e acompanhar seus pedidos.</p>
+
+            <form action="#" class="register-form">
+                <div class="form-group">
+                    <label for="name">Nome Completo:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Senha:</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="confirm-password">Confirmar Senha:</label>
+                    <input type="password" id="confirm-password" name="confirm-password" required>
+                </div>
+                
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">Eu concordo com os Termos de Serviço e Política de Privacidade.</label>
+                </div>
+                
+                <button type="submit" class="submit-button">Cadastrar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section contact-info">
+                <h3>Contato</h3>
+                <p>E-mail: contato@netclothes.com</p>
+                <p>Telefone: (31) 99999-9999</p>
+                <p>Endereço: Rua Santa Cruz, 123, Belo Horizonte - BH</p>
+            </div>
+            <div class="footer-section social-media">
+                <h3>Redes Sociais</h3>
+                <a href="#" class="social-icon">Facebook</a>
+                <a href="#" class="social-icon">Instagram</a>
+                <a href="#" class="social-icon">Twitter</a>
+            </div>
+            <div class="footer-section company-info">
+                <h3>Empresa</h3>
+                <ul>
+                    <li><a href="quemsomos.html">Sobre Nós</a></li>
+                    <li><a href="contato.html">Perguntas Frequentes</a></li>
+                </ul>
+            </div>
+            <div class="footer-section newsletter">
+                <h3>Exclusivo</h3>
+                <p>Receba nossas promoções exclusivas!</p>
+                <form action="#">
+                    <input type="email" placeholder="Seu e-mail">
+                    <button type="submit">Assinar</button>
+                </form>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2024 NETCLOTHES. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
